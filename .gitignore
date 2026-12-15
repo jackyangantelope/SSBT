@@ -1,0 +1,20 @@
+# ESP-IDF output and local settings
+/firmware/build*/
+/firmware/sdkconfig
+/firmware/sdkconfig.old
+/firmware/managed_components/
+/firmware/dependencies.lock
+*.bin
+*.elf
+*.map
+*.log
+*.zip
+*.exe
+
+# Editors and host tools
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

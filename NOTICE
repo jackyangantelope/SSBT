@@ -1,0 +1,49 @@
+SSBT
+====
+
+This firmware is based on BlueRetro by Jacques Gagnon and contributors.
+Copyright (c) 2019-2025, Jacques Gagnon
+Copyright (c) 2020-2022, Thanos Siopoudis
+https://github.com/darthcloud/BlueRetro/tree/e1a9831a875f5313a923160a1379a7ebbfaa2b11
+
+The Apache License 2.0 text from BlueRetro is included in LICENSE.
+Individual source files retain their original copyright and license notices.
+
+The SSBT distribution includes the PlayStation firmware source, a fixed
+ESP32 project name and target, and the HW1 configuration with a 160 MHz
+CPU setting. Changes to host.c, gpio.h, led.c, led.h and manager.c cover
+GPIO compatibility and board-specific LED behavior. The sample Bluetooth
+address in an upstream comment was removed.
+
+The bounded single-producer, single-consumer queue and headers are from
+liblfds 7.1.1 at the revision used by BlueRetro.
+https://github.com/darthcloud/liblfds7.1.1/tree/da3494fef10df4681e267d8b2b8cce2c90d5a9fa
+
+The source includes Espressif and Zephyr code. See the individual files
+for contributor credits. ESP-IDF 5.5.4 supplies the platform libraries.
+https://github.com/espressif/esp-idf/tree/v5.5.4
+
+The following MIT notice applies to the bare-metal application CPU code
+and to the MIT option for devcrypto. The devcrypto source also retains
+its original alternative license identifiers.
+
+Copyright (c) 2020 Daniel Frejek
+Copyright (C) 2008-2009 Héctor Martín <hector@marcansoft.com>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
